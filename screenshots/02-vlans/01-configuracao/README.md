@@ -29,12 +29,9 @@ acesso ao router — cada um ficou isolado na sua VLAN, com um endereço
 link-local atribuído automaticamente pelo sistema operativo.
 
 **Portátil 1 (VLAN 10):**
-
-![Portátil 1 isolado](02-portatil-1-isolado.png)
-
 **Portátil 2 (VLAN 20):**
 
-![Portátil 2 isolado](03-portatil-2-isolado.png)
+
 
 ## Resultado
 
