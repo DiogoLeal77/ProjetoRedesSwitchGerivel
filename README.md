@@ -4,7 +4,7 @@ Projeto pessoal de redes e virtualização — switch gerível Zyxel GS1200-5 + 
 
 ## A ideia do projeto
 
-A rede doméstica original é composta por dois switches não-geríveis. Isto significa que todos os dispositivos partilham a mesma rede e não existe qualquer controlo sobre o tráfego: não há segmentação, não há priorização, não há visibilidade.
+A minha rede doméstica original é composta por dois switches não-geríveis. Isto significa que todos os dispositivos partilham a mesma rede e não existe qualquer controlo sobre o tráfego: não há segmentação, não há priorização, não há visibilidade.
 
 Um switch não-gerível faz o básico , liga dispositivos entre si apenas. Toda a lógica que existe por trás de uma rede empresarial (VLANs, espelhamento de tráfego, priorização, agregação de ligações) fica escondida atrás de equipamento que não tem interface de gestão.
 
