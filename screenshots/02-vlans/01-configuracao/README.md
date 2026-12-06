@@ -28,8 +28,9 @@ via DHCP (na VLAN 1). Após a criação das VLANs 10 e 20, deixaram de ter
 acesso ao router — cada um ficou isolado na sua VLAN, com um endereço
 link-local atribuído automaticamente pelo sistema operativo.
 
-**Portátil 1 (VLAN 10):**
-**Portátil 2 (VLAN 20):**
+**Portátil 1 na VLAN 10:**
+
+**Portátil 2 na VLAN 20:**
 
 
 
