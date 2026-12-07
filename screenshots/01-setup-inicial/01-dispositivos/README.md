@@ -10,16 +10,6 @@
 | Funções principais | VLANs, port mirroring, QoS, link aggregation, IGMP snooping |
 | Papel no projeto | Equipamento utilizado para configurar e testar funcionalidades de gestão de rede |
 
-### Fotos
-
-Vista superior do equipamento.
-
-![Zyxel de cima](02-zyxel-cima.png)
-
-Vista frontal com as 5 portas RJ45 e os LEDs de estado.
-
-![Zyxel de frente](01-zyxel-frente.png)
-
 ### Porquê este switch
 
 O Zyxel GS1200-5 foi escolhido por ser um switch gerível, permitindo configurar e testar funcionalidades que não estão disponíveis num switch não-gerível convencional.
@@ -34,18 +24,18 @@ O Zyxel GS1200-5 foi escolhido por ser um switch gerível, permitindo configurar
 
 ## Clientes de teste
 
-O projeto utiliza dois portáteis como dispositivos clientes para realizar os diferentes ensaios de rede, permitindo gerar, receber e analisar tráfego.
+O projeto utiliza dois portáteis e um PC fixo como dispositivos clientes para realizar os diferentes ensaios de rede, permitindo gerar, receber e analisar tráfego.
 
 ### Portátil 1
 
-![Portátil 1](03-portatil-1.png)
+![Portátil 1](01-portatil-1.png)
 
 ### Portátil 2
 
-![Portátil 2](04-portatil-2.png)
+![Portátil 2](02-portatil-2.png)
 
-### Os dois portáteis
+### PC fixo
 
-Os dois equipamentos utilizados como clientes de teste no projeto.
+Equipamento adicional que poderá ser ligado ao switch gerível através da porta 4 ou 5, conforme as necessidades dos testes.
 
-![Portáteis lado a lado](05-portateis-lado-a-lado.png)
+![PC fixo](03-pc-fixo.png)
