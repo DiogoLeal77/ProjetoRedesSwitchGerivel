@@ -6,7 +6,7 @@ Para disponibilizar um servidor Linux dedicado aos testes de rede e à configura
 
 ### Criação da máquina virtual
 
-Foi criada uma máquina virtual com o nome Ubuntu, à qual foi associada a imagem ISO de instalação do sistema operativo Ubuntu Server.
+Foi criada uma máquina virtual com o nome Ubuntu Server, à qual foi associada a imagem ISO de instalação do sistema operativo.
 
 ![Criação da máquina virtual e seleção da ISO](01-criacao-vm-iso.png)
 
@@ -39,3 +39,11 @@ Durante a instalação, foi atribuído manualmente um endereço IPv4 estático a
 | Endereço IPv4 | 192.168.1.169/24 |
 
 ![Configuração do endereço IP do Ubuntu Server](05-configuracao-ip.png)
+
+## Acesso remoto por SSH
+
+Após a instalação e configuração do servidor, foi estabelecida uma ligação remota através de SSH, utilizando o PuTTY num dos portáteis da rede local.
+
+Esta ligação permite aceder ao Ubuntu Server remotamente através do endereço IPv4 configurado, sem necessidade de interagir diretamente com a máquina virtual.
+
+![Acesso remoto ao Ubuntu Server através de SSH](06-acesso-ssh-putty.png)
