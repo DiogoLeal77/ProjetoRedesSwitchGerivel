@@ -1,3 +1,5 @@
+
+
 # ProjetoRedesSwitchGerivel
 
 Projeto pessoal de redes e virtualização — switch gerível Zyxel GS1200-5 + servidor virtualizado.
@@ -6,29 +8,30 @@ Projeto pessoal de redes e virtualização — switch gerível Zyxel GS1200-5 + 
 
 A minha rede doméstica original é composta por dois switches não-geríveis. Isto significa que todos os dispositivos partilham a mesma rede e não existe qualquer controlo sobre o tráfego: não há segmentação, não há priorização, não há visibilidade.
 
-Um switch não-gerível faz o básico , liga dispositivos entre si apenas. Toda a lógica que existe por trás de uma rede empresarial (VLANs, espelhamento de tráfego, priorização, agregação de ligações) fica escondida atrás de equipamento que não tem interface de gestão.
+Um switch não-gerível faz o básico, liga dispositivos entre si apenas. Toda a lógica que existe por trás de uma rede empresarial (VLANs, espelhamento de tráfego, priorização, agregação de ligações) fica escondida atrás de equipamento que não tem interface de gestão.
 
-Este projeto introduz um **switch gerível (Zyxel GS1200-5)** na rede, não para substituir os switches existentes, mas para **criar um segmento controlado** onde seja possível experimentar, medir e documentar aquilo que uma rede gerível permite fazer e uma rede doméstica comum não permite.
+Este projeto introduz um switch gerível (Zyxel GS1200-5) na rede, não para substituir os switches existentes, mas para criar um segmento controlado onde seja possível experimentar, medir e documentar aquilo que uma rede gerível permite fazer e uma rede doméstica comum não permite.
 
 ## O que foi feito (Fase 1 — Switch Gerível)
 
 O projeto cobriu as seguintes funcionalidades e testes:
 
-- **VLANs:** Criação de VLANs 10 e 20, isolamento de portas e confirmação de comunicação cruzada.
-- **Port Mirroring:** Captura de tráfego de uma porta para outra, analisada com o Wireshark (ping e DNS).
-- **QoS (Prioridade):** Atribuição de filas de prioridade (Queue 0 a 3) e prova prática do efeito do QoS com o `iperf3` e congestionamento controlado.
-- **IGMP Snooping:** Controlo de tráfego multicast com e sem snooping, provando a entrega seletiva (usando `iperf 2`).
+- VLANs: Criação de VLANs 10 e 20, isolamento de portas e confirmação de comunicação cruzada.
+- Port Mirroring: Captura de tráfego de uma porta para outra, analisada com o Wireshark (ping e DNS).
+- QoS (Prioridade): Atribuição de filas de prioridade (Queue 0 a 3) e prova prática do efeito do QoS com o `iperf3` e congestionamento controlado.
+- IGMP Snooping: Controlo de tráfego multicast com e sem snooping, provando a entrega seletiva (usando `iperf 2`).
 
 ### Funcionalidades por implementar (Trabalho Futuro)
-- **Rate Limit (Limitação de Largura de Banda):** O hardware atual não possui esta funcionalidade nativa na interface gráfica. Fica registado como trabalho futuro para exploração, juntamente com a **Link Aggregation** (que requer hardware com múltiplas portas de rede).
+
+- Rate Limit (Limitação de Largura de Banda): O hardware atual não possui esta funcionalidade nativa na interface gráfica. Fica registado como trabalho futuro para exploração, juntamente com a Link Aggregation (que requer hardware com múltiplas portas de rede).
 
 ## O que se vai fazer (Fase 2 — Servidor virtualizado)
 
 Correr uma máquina virtual Ubuntu Server num PC, com Docker a alojar três serviços de rede, acessíveis a partir de qualquer ponto da rede:
 
-- **phpIPAM** — gestão de endereçamentos IP's
-- **NetBox** — documentação da infraestrutura de rede
-- **Zabbix** — monitorização e alertas
+- phpIPAM — gestão de endereçamentos IP's
+- NetBox — documentação da infraestrutura de rede
+- Zabbix — monitorização e alertas
 
 ## O que este projeto demonstra
 
@@ -42,6 +45,7 @@ Correr uma máquina virtual Ubuntu Server num PC, com Docker a alojar três serv
 
 ## Ferramentas Usadas
 
-- **Rede:** Zyxel GS1200-5, cabos Ethernet, Wireshark, Advanced IP Scanner, Zenmap, iperf 2, iperf3.
-- **Servidores:** VirtualBox, Ubuntu Server, Docker, PuTTY (SSH).
-- **Serviços:** phpIPAM, NetBox, Zabbix.
+- Rede: Zyxel GS1200-5, cabos Ethernet, Wireshark, Advanced IP Scanner, Zenmap, iperf 2, iperf3.
+- Servidores: VirtualBox, Ubuntu Server, Docker, PuTTY (SSH).
+- Serviços: phpIPAM, NetBox, Zabbix.
+
