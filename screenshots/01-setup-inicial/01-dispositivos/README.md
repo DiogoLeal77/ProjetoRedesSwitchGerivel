@@ -44,7 +44,7 @@ O Zyxel não substitui nenhum dos switches existentes. É inserido a seguir ao S
 
 ## Clientes de teste
 
-Para os testes que exigem dois dispositivos ligados ao switch gerível (segmentação VLAN, mirroring, QoS), o projeto usa dois portáteis.
+Para os testes que exigem dois dispositivos ligados ao switch gerível (segmentação VLAN, mirroring, QoS), o projeto usa dois portáteis e ocasionalmente um computador fixo.
 
 ### Portátil 1
 
