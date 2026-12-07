@@ -14,8 +14,6 @@ Este projeto introduz um **switch gerível (Zyxel GS1200-5)** na rede, não para
 
 O projeto cobriu as seguintes funcionalidades e testes:
 
-- **Acesso à interface web:** Configuração inicial e atribuição de um IP de gestão fixo.
-- **Baseline:** Teste de conectividade base antes de qualquer alteração (ping, Advanced IP Scanner, Zenmap).
 - **VLANs:** Criação de VLANs 10 e 20, isolamento de portas e confirmação de comunicação cruzada.
 - **Port Mirroring:** Captura de tráfego de uma porta para outra, analisada com o Wireshark (ping e DNS).
 - **QoS (Prioridade):** Atribuição de filas de prioridade (Queue 0 a 3) e prova prática do efeito do QoS com o `iperf3` e congestionamento controlado.
