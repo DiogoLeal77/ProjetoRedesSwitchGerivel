@@ -6,7 +6,7 @@ Para disponibilizar um servidor Linux dedicado aos testes de rede e à configura
 
 ### Criação da máquina virtual
 
-Foi criada uma máquina virtual com o nome Ubuntu Server, à qual foi associada a imagem ISO de instalação do sistema operativo.
+Foi criada uma máquina virtual com o nome Ubuntu, à qual foi associada a imagem ISO de instalação do sistema operativo Ubuntu Server.
 
 ![Criação da máquina virtual e seleção da ISO](01-criacao-vm-iso.png)
 
