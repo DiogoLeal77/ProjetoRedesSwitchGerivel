@@ -37,7 +37,7 @@ O Zyxel GS1200-5 foi escolhido precisamente por ser gerível. Um switch gerível
 
 O Zyxel não substitui nenhum dos switches existentes. É inserido a seguir ao Switch 2, entre este e os clientes de teste, sem alterar o Switch 1 nem a rede doméstica principal.
 
-- Porta 1 do Zyxel → ligada ao Switch 2 (para cima)
+- Porta 1 do Zyxel → ligada ao Switch 2 (segundo switch não gerível, por si ligado ao Switch 1 não gerível)
 - Porta 2 do Zyxel → ligada ao portátil 1 de teste principal
 - Porta 3 do Zyxel → ligada ao portátil 2 de teste principal
 - Portas 4–5 do Zyxel → livres
