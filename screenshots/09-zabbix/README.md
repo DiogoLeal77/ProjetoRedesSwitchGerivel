@@ -1,3 +1,5 @@
+
+
 # Zabbix (Monitorização e Alertas)
 
 O Zabbix é uma plataforma de monitorização de redes e servidores. A sua função neste homelab foi acompanhar o estado dos dispositivos e recolher métricas detalhadas do sistema operativo, gerando alertas automáticos quando algo falha.
@@ -42,7 +44,7 @@ A comunicação entre a VM e o Agente do Windows foi testada e validada com suce
 
 Para além do PC Fixo, foram configurados no Zabbix dois dispositivos domésticos:
 
-* Robo-Limpeza (192.168.1.130)
+- Robo-Limpeza (192.168.1.130)
 
 Como estes dispositivos não correm Windows nem Linux, não é possível instalar o Agente. A monitorização é feita através do template "Template Module ICMP Ping", que verifica se eles estão ligados à rede.
 
@@ -50,20 +52,21 @@ Como estes dispositivos não correm Windows nem Linux, não é possível instala
 
 1. Dashboard principal do Zabbix:
 
-   ![Dashboard do Zabbix](01-zabbix-dashboard.png)
+![Dashboard do Zabbix](01-zabbix-dashboard.png)
 
 2. Lista de Hosts monitorizados (PC Fixo):
 
-   ![Hosts do Zabbix](02-zabbix-hosts.png)
+![Hosts do Zabbix](02-zabbix-hosts.png)
 
 3. Configuração do Host PC-Fixo:
 
-   ![Configuração do PC-Fixo](03-zabbix-config-pcfixo.png)
+![Configuração do PC-Fixo](03-zabbix-config-pcfixo.png)
 
 4. Alertas de problemas:
 
-   ![Problemas no Zabbix](04-zabbix-problems.png)
+![Problemas no Zabbix](04-zabbix-problems.png)
 
 ## Conclusão
 
 O Zabbix está a monitorizar ativamente o PC Fixo (com métricas profundas via Agente) e os dispositivos IoT (via Ping). A capacidade de gerar alertas foi validada, provando que o sistema de monitorização está a funcionar na perfeição.
+
