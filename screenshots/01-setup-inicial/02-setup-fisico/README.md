@@ -13,14 +13,13 @@ Esta disposição permite utilizar o switch gerível como equipamento central do
 - PC fixo ligado ao switch gerível: permite adicionar um terceiro equipamento aos testes, quando necessário.
 
 ## Portas usadas
-
-| Porta do switch gerível | Ligada a | Notas |
-|---|---|---|
+| **Porta do switch gerível** | **Ligada a** | **Notas** |
+| --------------------------- | ------------ | -------- |
 | Porta 1 | Switch 2 | Ligação à rede existente |
 | Porta 2 | Portátil 1 | Cliente de teste principal |
 | Porta 3 | Portátil 2 | Cliente de teste secundário |
-| Porta 4 | PC fixo | Utilizada quando necessário |
-| Porta 5 | PC fixo | Alternativa à porta 4 |
+| Porta 4 | Equipamento adicional | Disponível para diferentes testes e configurações |
+| Porta 5 | Equipamento adicional | Disponível para diferentes testes e configurações |
 
 ## Fotos
 
