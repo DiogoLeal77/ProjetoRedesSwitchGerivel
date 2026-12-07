@@ -13,19 +13,17 @@
 
 ### Fotos
 
-**Cima** — vista superior, mostrando o formato compacto do equipamento.
+Cima: vista superior, mostrando o formato compacto do equipamento.
 
 ![Zyxel de cima](02-zyxel-cima.png)
 
-**Frente** — vista frontal com as 5 portas RJ45 e os LEDs de estado.
+Frente: vista frontal com as 5 portas RJ45 e os LEDs de estado.
 
 ![Zyxel de frente](01-zyxel-frente.png)
 
 ### Porquê este switch
 
-O Zyxel GS1200-5 foi escolhido precisamente por ser gerível. Um switch
-gerível permite configurar funcionalidades que um switch não-gerível
-simplesmente não suporta:
+O Zyxel GS1200-5 foi escolhido precisamente por ser gerível. Um switch gerível permite configurar funcionalidades que um switch não-gerível simplesmente não suporta:
 
 | Funcionalidade | O que acrescenta |
 |---|---|
@@ -37,19 +35,16 @@ simplesmente não suporta:
 
 ### Onde fica ligado
 
-O Zyxel não substitui nenhum dos switches existentes — é inserido
-**a seguir ao Switch 2**, entre este e os clientes de teste, sem alterar o
-Switch 1 nem a rede doméstica principal.
+O Zyxel não substitui nenhum dos switches existentes. É inserido a seguir ao Switch 2, entre este e os clientes de teste, sem alterar o Switch 1 nem a rede doméstica principal.
 
-- **Porta 1 do Zyxel** → ligada ao Switch 2 (para cima)
-- **Porta 2 do Zyxel** → ligada ao portatil 1 de teste principal
-- **Porta 3 do Zyxel** → ligada ao portatil 2 de teste principal
-- **Portas 4–5 do Zyxel** → livres
+- Porta 1 do Zyxel → ligada ao Switch 2 (para cima)
+- Porta 2 do Zyxel → ligada ao portátil 1 de teste principal
+- Porta 3 do Zyxel → ligada ao portátil 2 de teste principal
+- Portas 4–5 do Zyxel → livres
 
 ## Clientes de teste
 
-Para os testes que exigem dois dispositivos ligados ao switch gerível
-(segmentação VLAN, mirroring, QoS), o projeto usa dois portáteis.
+Para os testes que exigem dois dispositivos ligados ao switch gerível (segmentação VLAN, mirroring, QoS), o projeto usa dois portáteis.
 
 ### Portátil 1
 
@@ -61,7 +56,6 @@ Para os testes que exigem dois dispositivos ligados ao switch gerível
 
 ### Os dois portáteis lado a lado
 
-Os dois portáteis que vão servir de clientes de teste nos ensaios de
-segmentação.
+Os dois portáteis que vão servir de clientes de teste nos ensaios de segmentação.
 
 ![Portáteis lado a lado](05-portateis-lado-a-lado.png)
